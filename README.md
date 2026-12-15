@@ -20,14 +20,12 @@ src/data/
 src/train/
   train_openfold.py          # OpenFold fine-tuning entry point
   param_count.py             # parameter counts for the base model
-src/paper/
-  paired_plot.py             # paired per-cluster dot plots
-  paper.tex, mybib.bib, ...  # paper sources: local only, not published
-src/resources/
-  openfold_params/           # LICENSE and README.txt only (local); checkpoints must be downloaded
 .gitignore
+README.md
 requirements.txt
 ```
+
+Model checkpoints are downloaded separately (see Base checkpoint), and the local OpenFold clone lives under `openfold/`; neither is part of this repository.
 
 Raw data, generated data, checkpoints, the MMseqs2 binary and training outputs are not in the repository. They are regenerated locally, as described below.
 
