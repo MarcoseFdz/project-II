@@ -1,0 +1,42 @@
+{
+  "version": "split-config-v5",
+  "pretrain_cutoff": "2021-12-31",
+  "eligibility_rule": "all_members_post_cutoff",
+  "seed": 42,
+  "identity": 0.4,
+  "coverage": 0.8,
+  "cov_mode": 0,
+  "cluster_mode": 0,
+  "sensitivity_identity": 0.3,
+  "max_train_per_cluster": 10,
+  "weight_rule": "1/min(|C|,10) train; 1/|C| val/test",
+  "val_clusters": 14,
+  "min_test_clusters": 5,
+  "expected_eligible_clusters": 20,
+  "expected_pool_size": 1604,
+  "expected_clusters": 142,
+  "input_fasta_sha256": "526089c024d0bf03f83973a6672725091248897d735b6d74d9c4b99b827da434",
+  "min_resolved_residues": 16,
+  "val_fraction": 0.1,
+  "expected_selection_count": {
+    "mid": 633,
+    "small": 10
+  },
+  "expected_selection_sha256": {
+    "mid": "41b947e29a734485bf19830f69886f4795c8153e6c5fc4a72a5a0e3113c9a3cc",
+    "small": "69b00a711c859dc4b9b01f8fa515304bd2a28ba075b84bb72ab948421eef5b4a"
+  },
+  "small": {
+    "pool_rule": "first_eligible_test_plus_first_9_others",
+    "pool_size": 10,
+    "fixed_counts": {
+      "train": 8,
+      "val": 1,
+      "test": 1
+    },
+    "chains_per_cluster": 1,
+    "min_test_clusters": 1,
+    "claims": "blocked",
+    "expected_split_version": "split-v7/small/s42/id040/cut2021-12-31/k1"
+  }
+}

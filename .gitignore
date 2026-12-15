@@ -1,0 +1,48 @@
+# Internal: never published
+/AGENTS.md
+/AGENTS_es.md
+/court/
+/literature/
+/openfold/
+/proteindex/
+/tests/
+/VM/
+/.obsidian/
+/.opencode/
+/.opencode.json
+
+# Paper: not published
+/src/paper/
+
+# Third-party binaries and virtual environments
+/tools/
+/.venv*/
+
+# Model checkpoints (large; re-download, see README)
+/src/resources/
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs (local)
+/src/train/outputs/
+
+# Data: raw and generated (regenerate with src/data scripts)
+/src/data/mmcif_files/
+/src/data/curated/
+/src/data/index.json
+/src/data/kinase_ids.txt
+/src/data/failed_ids.txt
+/src/data/data_report.md
+*.cif
+*.a3m
+
+# Secrets
+*.pem
+*.key
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
