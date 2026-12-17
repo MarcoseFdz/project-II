@@ -1,0 +1,16 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+type: command
+display_name: proteindex-data-small-mid
+experiment_name: proteindex-data
+code: ../
+command: bash azureml_job.sh ${{outputs.datasets}}
+environment: azureml:proteindex-env@latest
+compute: azureml:cluster-proyectos2-mefc
+resources:
+  instance_count: 1
+limits:
+  timeout: 172800
+outputs:
+  datasets:
+    type: uri_folder
+    mode: upload

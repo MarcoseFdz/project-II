@@ -1,0 +1,6 @@
+httpx==0.29.0
+numpy==2.2.6
+torch==2.5.1
+pytorch-lightning==2.6.6
+wandb==0.31.3
+deepspeed
